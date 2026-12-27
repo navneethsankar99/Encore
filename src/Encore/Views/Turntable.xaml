@@ -1,0 +1,32 @@
+<UserControl x:Class="Encore.Views.Turntable" xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <Viewbox>
+    <Grid Width="340" Height="300">
+      <Grid Width="290" Height="290" HorizontalAlignment="Left">
+        <Ellipse Fill="#FF0C0C0E" Stroke="#40FFFFFF"/>
+        <Ellipse Margin="14" Stroke="#22FFFFFF"/>
+        <Ellipse Margin="26" Stroke="#18FFFFFF"/>
+        <Ellipse Margin="38" Stroke="#22FFFFFF"/>
+        <Ellipse Margin="50" Stroke="#18FFFFFF"/>
+        <Ellipse Margin="62" Stroke="#22FFFFFF"/>
+        <Ellipse>
+          <Ellipse.Fill>
+            <LinearGradientBrush StartPoint="0,0" EndPoint="1,1">
+              <GradientStop Color="#30FFFFFF" Offset="0.15"/><GradientStop Color="#00FFFFFF" Offset="0.42"/>
+              <GradientStop Color="#00FFFFFF" Offset="0.58"/><GradientStop Color="#30FFFFFF" Offset="0.85"/>
+            </LinearGradientBrush>
+          </Ellipse.Fill>
+        </Ellipse>
+        <Ellipse Margin="72" RenderTransformOrigin="0.5,0.5">
+          <Ellipse.Fill><ImageBrush x:Name="Cover" Stretch="UniformToFill"/></Ellipse.Fill>
+          <Ellipse.RenderTransform><RotateTransform x:Name="Spin"/></Ellipse.RenderTransform>
+        </Ellipse>
+        <Ellipse Width="9" Height="9" Fill="#FF0C0C0E" Stroke="#80FFFFFF"/>
+      </Grid>
+      <Canvas Name="Arm">
+        <Canvas.RenderTransform><RotateTransform x:Name="ArmAngle" Angle="-12" CenterX="298" CenterY="30"/></Canvas.RenderTransform>
+        <Path Stroke="#FFD8D8DC" StrokeThickness="5" StrokeStartLineCap="Round" StrokeEndLineCap="Round" StrokeLineJoin="Round" Data="M298,30 L290,170 L250,206"/>
+        <Ellipse Canvas.Left="284" Canvas.Top="16" Width="28" Height="28" Fill="#FF9A9AA2"/>
+      </Canvas>
+    </Grid>
+  </Viewbox>
+</UserControl>

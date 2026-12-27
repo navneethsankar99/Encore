@@ -1,0 +1,14 @@
+<local:OverlayWindow x:Class="Encore.Views.LyricsBarWindow" xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+                     xmlns:local="clr-namespace:Encore.Views" Title="Encore lyrics bar">
+  <Border VerticalAlignment="Bottom" HorizontalAlignment="Center" CornerRadius="18" Background="#B0101014" Padding="28,12">
+    <StackPanel Name="Lines">
+      <StackPanel.RenderTransform><TranslateTransform x:Name="Slide"/></StackPanel.RenderTransform>
+      <Viewbox StretchDirection="DownOnly" MaxWidth="930">
+        <TextBlock Name="Current" FontFamily="Segoe UI" FontSize="30" FontWeight="SemiBold" Foreground="White" Margin="10,0">
+          <TextBlock.Effect><DropShadowEffect x:Name="Shine" ShadowDepth="0" BlurRadius="18" Opacity="0.8"/></TextBlock.Effect>
+        </TextBlock>
+      </Viewbox>
+      <Viewbox StretchDirection="DownOnly" MaxWidth="930"><TextBlock Name="Next" FontFamily="Segoe UI" FontSize="18" Foreground="#B8FFFFFF" Margin="0,4,0,0"/></Viewbox>
+    </StackPanel>
+  </Border>
+</local:OverlayWindow>

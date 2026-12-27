@@ -1,0 +1,6 @@
+bin/
+obj/
+.vs/
+app/
+TestResults/
+old-scripts/

@@ -1,0 +1,9 @@
+<UserControl x:Class="Encore.Views.MediaButtons" xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <StackPanel Orientation="Horizontal" HorizontalAlignment="Center">
+    <Button Name="Previous" Content="&#xE892;" ToolTip="Previous song" Style="{StaticResource RoundButton}" Click="OnClick"/>
+    <Button Name="Play" Content="&#xE769;" ToolTip="Play or pause" Style="{StaticResource RoundButton}" Click="OnClick"/>
+    <Button Name="Next" Content="&#xE893;" ToolTip="Next song" Style="{StaticResource RoundButton}" Click="OnClick"/>
+    <Button Name="FullScreen" Content="&#xE740;" ToolTip="Open lyrics screen" Style="{StaticResource RoundButton}" Click="OnClick"/>
+    <Button Name="Look" Content="&#xE790;" ToolTip="Change look (up and down arrows)" Style="{StaticResource RoundButton}" Click="OnClick" Visibility="Collapsed"/>
+  </StackPanel>
+</UserControl>
