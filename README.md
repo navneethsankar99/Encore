@@ -3,11 +3,34 @@
 Synced lyrics and a small music island for Windows. Encore follows whatever is playing on the PC, such as YouTube
 Music in a browser, and shows its lyrics in time with the song.
 
+![The Turntable look: a spinning record beside scrolling lyrics](docs/images/turntable.jpg)
+
 - **Island** at the top of the screen: cover, title and moving sound bars. Point at it for previous, pause, next
   and progress. Click it to open the lyrics screen.
 - **Lyrics screen** with eight animated looks: Turntable, Sleeve, Aura, Stars, Lens, Terminal, Big cover and Waves.
 - **English letters:** lyrics in Hindi, Malayalam, Korean and other scripts are spelled in English letters.
 - **Optional extras**, off by default: a lyrics bar, a corner turntable and an edge glow that follows the beat.
+
+## Screenshots
+
+**The island**, opened by pointing at it:
+
+![The island showing the song, progress and playback buttons](docs/images/island.jpg)
+
+**The looks:**
+
+| | |
+|---|---|
+| <img src="docs/images/turntable.jpg" alt="A spinning record beside scrolling lyrics"><br>Turntable | <img src="docs/images/sleeve.jpg" alt="A record sliding out of its cover, beside the lyrics"><br>Sleeve |
+| <img src="docs/images/aura.jpg" alt="The cover with a glow behind it, beside the lyrics"><br>Aura | <img src="docs/images/stars.jpg" alt="Each word of a line as a star, joined into a constellation"><br>Stars |
+| <img src="docs/images/lens.jpg" alt="Blurred words coming into focus as they are sung"><br>Lens | <img src="docs/images/terminal.jpg" alt="Lyrics typed out like a computer terminal"><br>Terminal |
+| <img src="docs/images/big-cover.jpg" alt="A large cover above the current line"><br>Big cover | <img src="docs/images/waves.jpg" alt="The current line above rolling waves"><br>Waves |
+
+**Optional extras:** the lyrics bar and corner turntable.
+
+![A floating lyrics bar and a small turntable in the corner](docs/images/extras.jpg)
+
+The song in these pictures is made up.
 
 ## Install it
 
