@@ -65,3 +65,7 @@ Add `-StartWithWindows` to open it at sign-in, or `-Remove` to undo both.
 | Anything else | Look at the end of `app\encore.log`. |
 
 See [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md) for how the code works.
+
+## Licence
+
+[MIT](LICENSE)
